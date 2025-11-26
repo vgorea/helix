@@ -1,0 +1,28 @@
+theme = "gruvbox-material"
+
+[editor]
+mouse = true
+end-of-line-diagnostics = "hint"
+
+# [editor.cursor-shape]
+# insert = "bar"
+# normal = "block"
+
+[keys.normal]
+'-' = [
+  ':sh rm -f /tmp/unique-file',
+  ":insert-output yazi '%{buffer_name}' --chooser-file=/tmp/unique-file",
+  ':insert-output echo "\x1b[?1049h\x1b[?2004h" > /dev/tty',
+  ':open %sh{cat /tmp/unique-file}',
+  ':redraw',
+]
+"X" = ["extend_line_up", "extend_to_line_bounds"]
+"C-h" = "jump_view_left"
+"C-l" = "jump_view_right"
+"C-j" = "jump_view_down"
+"C-k" = "jump_view_up"
+
+
+[editor.inline-diagnostics]
+cursor-line = "hint"
+other-lines = "disable"
