@@ -1,12 +1,13 @@
-theme = "gruvbox-material"
+theme = "kanagawa"
 
 [editor]
 mouse = true
 end-of-line-diagnostics = "hint"
 
-# [editor.cursor-shape]
-# insert = "bar"
-# normal = "block"
+[editor.cursor-shape]
+insert = "bar"
+normal = "block"
+select = "underline"
 
 [keys.normal]
 '-' = [
@@ -21,7 +22,7 @@ end-of-line-diagnostics = "hint"
 "C-l" = "jump_view_right"
 "C-j" = "jump_view_down"
 "C-k" = "jump_view_up"
-
+"B" = ":sh git blame -L %{cursor_line},%{cursor_line} %{buffer_name}"
 
 [editor.inline-diagnostics]
 cursor-line = "hint"

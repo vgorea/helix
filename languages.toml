@@ -1,15 +1,27 @@
 [[language]]
+name = "javascript"
+language-servers = [ "typescript-language-server" ]
+formatter = { command = "prettier", args = ["--parser", "javascript"] }
+
+[[language]]
 name = "jsx"
-language-servers = [ "tailwindcss-ls", "typescript-language-server" ]
+language-servers = [ "typescript-language-server" ]
+formatter = { command = "prettier", args = ["--parser", "javascript"] }
+
+[[language]]
+name = "typescript"
+language-servers = [ "typescript-language-server" ]
+formatter = { command = "prettier", args = ["--parser", "typescript"] }
 
 [[language]]
 name = "tsx"
-language-servers = [ "tailwindcss-ls", "typescript-language-server" ]
+language-servers = [ "typescript-language-server" ]
+formatter = { command = "prettier", args = ["--parser", "typescript"] }
 
 [[language]]
 name = "html"
-language-servers = [ "tailwindcss-ls", "vscode-html-language-server" ]
+language-servers = [ "vscode-html-language-server" ]
 
 [[language]]
 name = "css"
-language-servers = [ "tailwindcss-ls", "vscode-css-language-server" ]
+language-servers = [ "vscode-css-language-server" ]
